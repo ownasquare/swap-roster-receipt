@@ -122,6 +122,9 @@ sentence. The UI never shows stack traces, codes, or source data.
   download, malformed and ambiguous replacement recovery, keyboard focus,
   interaction exclusions, console/page errors, viewport overflow, and six
   responsive light/dark screenshots.
+- `npm run proof:update` is the only command that rewrites proof screenshots;
+  ordinary E2E validation exercises the same viewport and color-scheme matrix
+  without introducing raster-byte churn into a clean worktree.
 - All data is invented. No provider or real workforce system participates.
 
 ## Proof boundary

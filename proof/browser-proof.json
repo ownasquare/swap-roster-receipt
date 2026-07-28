@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-07-28T01:35:51Z",
+  "generated_at": "2026-07-28T01:41:20Z",
   "scope": "Local synthetic-data browser proof only",
   "command": "npm run test:e2e",
   "result": {
@@ -77,7 +77,7 @@
       "path": "proof/screenshots/desktop-dark-review.png",
       "viewport": "1440x1000",
       "appearance": "dark",
-      "sha256": "f8d260b1e3a5e3b0b82d751c7297792dca406b322f16fa12f2af2aebd8fd2b33",
+      "sha256": "14bb55a3d8157e11405912fd9c8cb25d0c444a89da46e323d34e2e050f5353ef",
       "inspected": true,
       "outcome": "pass"
     }

@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
-  "validated_at": "2026-07-28T01:35:51Z",
+  "validated_at": "2026-07-28T01:42:04Z",
   "claim_id": "20260727T180113-0700-lane12-swap-roster-receipt",
+  "validated_source_commit": "439cc19808e5969cffda119ce00262b407beb9f5",
   "proof_class": "local_open_source_experiment",
   "tests_passed": true,
   "secret_scan_passed": true,
@@ -81,6 +82,7 @@
   },
   "commands": [
     "npm ci",
+    "npm run proof:update",
     "npm run validate",
     "npm run build",
     "npm pack --dry-run"
@@ -92,6 +94,7 @@
     "Full-page phone proof exposed a fixed skip link in the screenshot compositor; changing it to an absolute off-canvas link preserved keyboard access and removed the visual overlap.",
     "Dark proof exposed inherited black text on dark task, result, metric, and finding surfaces; explicit token-based surface colors fixed the contrast and all six images were regenerated.",
     "The initial Playwright process inherited conflicting NO_COLOR and FORCE_COLOR variables; the scoped runner now removes both from its child process, leaving final validation output clean without warning suppression.",
+    "A committed desktop-dark PNG could rasterize to different bytes across otherwise identical browser runs; screenshot regeneration is now an explicit proof:update operation while ordinary E2E validates the same matrix without rewriting artifacts.",
     "Every final screenshot is source-hashed in proof/browser-proof.json and was individually inspected after the final visual fixes."
   ],
   "proof_boundaries": {
@@ -110,6 +113,7 @@
   },
   "publication_receipt": {
     "status": "pending_scoped_github_helper",
-    "reserved_repository": "https://github.com/ownasquare/swap-roster-receipt"
+    "reserved_repository": "https://github.com/ownasquare/swap-roster-receipt",
+    "note": "The exact evidence-follow-up SHA will be stored by the scoped publisher, lane state, and immutable completed-app record because a committed file cannot contain its own commit SHA."
   }
 }

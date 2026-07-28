@@ -20,6 +20,7 @@ npm ci
 npm run format
 npm run validate
 npm run build
+npm run proof:update
 ```
 
 Vitest covers pure TypeScript transformations. Playwright is the only E2E test
@@ -36,4 +37,6 @@ Keep changes focused and explain:
 - whether screenshots were regenerated and inspected.
 
 Update the data contract, architecture record, changelog, and completion
-evidence whenever observable behavior changes.
+evidence whenever observable behavior changes. `proof:update` rewrites the six
+committed responsive screenshots; inspect every regenerated image before
+staging it.

@@ -22,12 +22,16 @@ responsive light/dark screenshots were regenerated and individually inspected
 after fixing a skip-link capture artifact and dark surface contrast.
 `proof/browser-proof.json` records the hashes and proof boundaries;
 `proof/validation-receipt.json` records the release gates.
+Validated source commit
+`439cc19808e5969cffda119ce00262b407beb9f5` exists. The evidence follow-up
+prevents ordinary E2E from rewriting screenshot bytes and has passed the full
+validation suite.
 
 ## First incomplete step
 
-Make a coherent clean `main` commit. Publish only through the scoped GitHub
-helper, read back public `main`, record the state receipt, write the immutable
-completed-app registry record, and close Lane 12.
+Commit the evidence follow-up and prove a clean `main`. Publish only through
+the scoped GitHub helper, read back public `main`, record the state receipt,
+write the immutable completed-app registry record, and close Lane 12.
 
 ## Boundaries
 

@@ -36,7 +36,9 @@ onboarding, login, credential, settings, or theme action exists.
 - Screenshot inspection: final phone, tablet, and desktop images in light and
   dark appearance were individually inspected. A visible skip-link artifact in
   full-page capture and dark-surface contrast defect were fixed, regenerated,
-  and re-inspected; the final six passed.
+  and re-inspected; the final six passed. Regeneration is now explicit through
+  `npm run proof:update`, so ordinary E2E cannot dirty a clean worktree through
+  harmless raster-byte variance.
 - Runtime integrity: no browser console or page errors.
 - Data integrity: invented fixtures only; no real employee or schedule data.
 - Warning triage: conflicting inherited terminal-color variables are removed
@@ -57,9 +59,21 @@ onboarding, login, credential, settings, or theme action exists.
 - App path:
   `/Users/fortunevieyra/Documents/Github/ai-projects/factory-apps/lane-12/swap-roster-receipt`
 - Branch: `main`
-- Local commit SHA: pending release-validation commit.
-- Committed paths: pending release-validation commit.
-- Validation commands: pending final receipt.
+- Validated source commit:
+  `439cc19808e5969cffda119ce00262b407beb9f5`.
+- Source commit paths: 50 repository files covering application source, tests,
+  scripts, open-source documentation, product decisions, completion and
+  handoff records, synthetic fixtures, screenshots, lockfile, and validation
+  receipt.
+- Validation commands: `npm ci`, `npm run proof:update`, `npm run validate`,
+  `npm run build`, `npm pack --dry-run`, and `git diff --cached --check`.
+- The post-commit smoke exposed nondeterministic browser PNG bytes; the
+  evidence follow-up makes screenshot regeneration explicit, records the final
+  inspected hash, reruns the full validation suite, and must pass a clean-tree
+  check before publication.
+- The exact final evidence-follow-up SHA is recorded by the scoped publisher,
+  lane state, and immutable completed-app record because this file cannot
+  contain the SHA of the commit that contains its own final-SHA update.
 
 ## Push evidence
 

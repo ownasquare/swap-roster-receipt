@@ -119,6 +119,16 @@ covers the real automatic workflow, download, replacement recovery, keyboard
 focus, phone/tablet/desktop responsiveness, and automatic light/dark
 appearance. All fixtures are synthetic.
 
+Regenerate the committed screenshot matrix only when rendered behavior changes:
+
+```sh
+npm run proof:update
+```
+
+Inspect all six generated images before committing them. Ordinary
+`npm run test:e2e` verifies the same responsive matrix without rewriting proof
+artifacts.
+
 ## Architecture
 
 The application is intentionally small:

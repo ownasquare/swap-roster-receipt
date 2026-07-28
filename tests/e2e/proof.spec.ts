@@ -1,4 +1,4 @@
-import { readFile } from "node:fs/promises";
+import { access, readFile } from "node:fs/promises";
 
 import { expect, test, type Page } from "@playwright/test";
 
@@ -69,6 +69,7 @@ test("captures the responsive light and dark proof matrix", async ({
   page,
 }) => {
   const errors = monitorRuntime(page);
+  const updateScreenshots = process.env.UPDATE_PROOF_SCREENSHOTS === "1";
   const viewports = [
     { name: "phone", width: 390, height: 844 },
     { name: "tablet", width: 768, height: 1024 },
@@ -87,10 +88,15 @@ test("captures the responsive light and dark proof matrix", async ({
         "scrollWidth",
         viewport.width,
       );
-      await page.screenshot({
-        path: `proof/screenshots/${viewport.name}-${scheme}-review.png`,
-        fullPage: true,
-      });
+      const screenshotPath = `proof/screenshots/${viewport.name}-${scheme}-review.png`;
+      if (updateScreenshots) {
+        await page.screenshot({
+          path: screenshotPath,
+          fullPage: true,
+        });
+      } else {
+        await access(screenshotPath);
+      }
     }
   }
 

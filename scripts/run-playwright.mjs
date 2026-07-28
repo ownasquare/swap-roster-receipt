@@ -5,6 +5,9 @@ const environment = { ...process.env };
 delete environment.FORCE_COLOR;
 delete environment.NO_COLOR;
 
+const updateProof = process.argv.slice(2).includes("--update-proof");
+if (updateProof) environment.UPDATE_PROOF_SCREENSHOTS = "1";
+
 const cli = fileURLToPath(
   new URL("../node_modules/@playwright/test/cli.js", import.meta.url),
 );
