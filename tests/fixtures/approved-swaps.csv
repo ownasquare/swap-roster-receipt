@@ -1,0 +1,4 @@
+swap_id,status,swap_type,original_employee_id,replacement_employee_id,original_shift_date,original_shift_start,original_shift_end,replacement_shift_date,replacement_shift_start,replacement_shift_end
+SW-100,approved,coverage,E-001,E-002,2026-08-01,09:00,17:00,,,
+SW-101,approved,coverage,E-003,E-005,2026-08-02,10:00,18:00,,,
+SW-102,pending,coverage,E-004,E-006,2026-08-03,08:00,16:00,,,

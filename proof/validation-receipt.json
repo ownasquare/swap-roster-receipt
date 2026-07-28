@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "validated_at": "2026-07-28T01:35:51Z",
+  "claim_id": "20260727T180113-0700-lane12-swap-roster-receipt",
+  "proof_class": "local_open_source_experiment",
+  "tests_passed": true,
+  "secret_scan_passed": true,
+  "license_check_passed": true,
+  "package_install_smoke_passed": true,
+  "local_workflow_proof": {
+    "status": "passed",
+    "details": "Playwright exercised the real local two-file selection, automatic receipt, reflected and review results, malformed and ambiguous replacement recovery, and formula-safe review download with synthetic CSV files."
+  },
+  "browser_proof": {
+    "status": "passed",
+    "details": "Nine Playwright E2E tests passed with zero console or page errors. Phone, tablet, and desktop screenshots in automatic light and dark appearance were regenerated and individually inspected."
+  },
+  "environment": {
+    "operating_system": "macOS 26.3 build 25D5112c",
+    "node": "v23.6.0",
+    "npm": "11.6.0",
+    "playwright": "1.62.0",
+    "browser": "Chromium through Playwright",
+    "data_integrity": "invented_fixture_data_only",
+    "localhost_integrity": "real Vite server at 127.0.0.1:43212 using production source modules"
+  },
+  "scope": [
+    "bounded local UTF-8 CSV parsing",
+    "header-based roster and swap-log role detection",
+    "exact ISO date and 24-hour time validation",
+    "approved one-way coverage and two-way swap expansion",
+    "pending, rejected, and cancelled event exclusion",
+    "overlapping approved-event conflict isolation",
+    "exact assignment comparison with source rows",
+    "formula-safe exception CSV generation and browser download",
+    "one-action minimum-interaction path",
+    "friendly malformed and ambiguous replacement recovery",
+    "keyboard focus and named live-region semantics",
+    "forbidden control absence",
+    "phone, tablet, and desktop responsive behavior",
+    "automatic light and dark appearance",
+    "package, dependency, license, secret, and repository policy"
+  ],
+  "results": {
+    "unit_tests_passed": 14,
+    "unit_tests_failed": 0,
+    "playwright_tests_passed": 9,
+    "playwright_tests_failed": 0,
+    "format_check_passed": true,
+    "lint_check_passed": true,
+    "type_check_passed": true,
+    "build_passed": true,
+    "dependency_audit_passed": true,
+    "dependency_vulnerability_count": 0,
+    "secret_scan_passed": true,
+    "license_check_passed": true,
+    "project_audit_passed": true,
+    "clean_install_passed": true,
+    "package_dry_run_passed": true,
+    "package_dry_run_file_count": 47,
+    "interaction_budget": {
+      "status": "passed",
+      "shortest_path": [
+        "select or drop one roster CSV and one swap-log CSV together",
+        "read the automatically visible receipt"
+      ],
+      "click_or_tap_actions": 1,
+      "additional_interactions": "The optional review-CSV download appears only after the inline primary result.",
+      "redundant_actions": "none"
+    },
+    "accessibility_responsive_proof": {
+      "status": "passed",
+      "keyboard_upload_focus": "passed with visible focus",
+      "aria_live_status": "polite",
+      "horizontal_overflow": "none at 390, 768, and 1440 CSS pixels",
+      "console_errors": 0,
+      "page_errors": 0,
+      "screenshots_inspected": 6,
+      "screenshot_manifest": "proof/browser-proof.json"
+    }
+  },
+  "commands": [
+    "npm ci",
+    "npm run validate",
+    "npm run build",
+    "npm pack --dry-run"
+  ],
+  "observations": [
+    "The first E2E run found an unrelated process already listening on port 4173; the repository-scoped Playwright server moved to unused port 43212 and the unrelated listener was not modified.",
+    "Early Playwright assertions counted the native file input's accessible button role as a redundant HTML button; the corrected contract distinguishes the one essential file control from added button elements.",
+    "A singular result heading initially rendered 'event need review'; the source grammar was corrected and re-proved.",
+    "Full-page phone proof exposed a fixed skip link in the screenshot compositor; changing it to an absolute off-canvas link preserved keyboard access and removed the visual overlap.",
+    "Dark proof exposed inherited black text on dark task, result, metric, and finding surfaces; explicit token-based surface colors fixed the contrast and all six images were regenerated.",
+    "The initial Playwright process inherited conflicting NO_COLOR and FORCE_COLOR variables; the scoped runner now removes both from its child process, leaving final validation output clean without warning suppression.",
+    "Every final screenshot is source-hashed in proof/browser-proof.json and was individually inspected after the final visual fixes."
+  ],
+  "proof_boundaries": {
+    "local": "passed",
+    "github_publication": "not_run",
+    "hosted": "not_run",
+    "production": "not_run",
+    "provider": "not_run",
+    "payment": "not_run",
+    "demand": "current_public_pain_evidence_only_no_customer_usage_or_revenue_proof"
+  },
+  "warning_issue_triage": {
+    "status": "resolved",
+    "suppression": "none",
+    "details": "All dependency, source, browser, formatting, type, screenshot, and terminal-color warnings or defects were fixed at their cause."
+  },
+  "publication_receipt": {
+    "status": "pending_scoped_github_helper",
+    "reserved_repository": "https://github.com/ownasquare/swap-roster-receipt"
+  }
+}

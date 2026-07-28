@@ -1,0 +1,35 @@
+{
+  "name": "swap-roster-receipt",
+  "version": "1.0.0",
+  "description": "Verify that approved shift swaps are reflected in a current roster.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:e2e": "node scripts/run-playwright.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "node scripts/lint.mjs",
+    "typecheck": "tsc --noEmit",
+    "deps:audit": "npm audit --audit-level=high",
+    "secrets:scan": "node scripts/secret-scan.mjs",
+    "license:check": "node scripts/license-check.mjs",
+    "audit:project": "node scripts/audit-project.mjs",
+    "validate": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run test:e2e && npm run deps:audit && npm run secrets:scan && npm run license:check && npm run audit:project"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^26.1.2",
+    "prettier": "^3.9.6",
+    "typescript": "^5.9.3",
+    "vite": "^8.1.5",
+    "vitest": "^3.2.7"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

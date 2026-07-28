@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-28T01:35:51Z",
+  "scope": "Local synthetic-data browser proof only",
+  "command": "npm run test:e2e",
+  "result": {
+    "status": "passed",
+    "tests_passed": 9,
+    "tests_failed": 0,
+    "console_errors": 0,
+    "page_errors": 0
+  },
+  "covered_paths": [
+    "automatic two-file processing",
+    "header-based file-role detection",
+    "reflected receipt",
+    "mismatch receipt",
+    "malformed CSV recovery",
+    "ambiguous file-role recovery",
+    "file replacement recovery",
+    "exception CSV download",
+    "keyboard focus",
+    "named live regions",
+    "forbidden interaction absence",
+    "horizontal overflow checks"
+  ],
+  "warning_triage": [
+    {
+      "warning": "Initial NO_COLOR and FORCE_COLOR conflict in the Playwright child process",
+      "source": "Inherited terminal-color environment",
+      "impact": "Resolved by removing both color-control variables only for the scoped child process; final validation output is clean",
+      "suppressed": false
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "proof/screenshots/phone-light-review.png",
+      "viewport": "390x844",
+      "appearance": "light",
+      "sha256": "1d90974765c504a61afbc5b1db14516891177bd906af7fa45e6ad06c88e48e9f",
+      "inspected": true,
+      "outcome": "pass"
+    },
+    {
+      "path": "proof/screenshots/phone-dark-review.png",
+      "viewport": "390x844",
+      "appearance": "dark",
+      "sha256": "61be91d29a78493395bc9c2b747b006b4bd715a4e1579ae22f673c4aafca9c05",
+      "inspected": true,
+      "outcome": "pass"
+    },
+    {
+      "path": "proof/screenshots/tablet-light-review.png",
+      "viewport": "768x1024",
+      "appearance": "light",
+      "sha256": "a78b1930f10baf7a6514769e328ebbd4aab1571325c44ab3cfa1cb84d5afcd29",
+      "inspected": true,
+      "outcome": "pass"
+    },
+    {
+      "path": "proof/screenshots/tablet-dark-review.png",
+      "viewport": "768x1024",
+      "appearance": "dark",
+      "sha256": "a8cd2da3f0583819eda6671934f631499330bcdb81069942c3e14699a11c705e",
+      "inspected": true,
+      "outcome": "pass"
+    },
+    {
+      "path": "proof/screenshots/desktop-light-review.png",
+      "viewport": "1440x1000",
+      "appearance": "light",
+      "sha256": "62b42488a673da5a0499c345213041f183b68746fc35f6cd9ceb5343a835ec6e",
+      "inspected": true,
+      "outcome": "pass"
+    },
+    {
+      "path": "proof/screenshots/desktop-dark-review.png",
+      "viewport": "1440x1000",
+      "appearance": "dark",
+      "sha256": "f8d260b1e3a5e3b0b82d751c7297792dca406b322f16fa12f2af2aebd8fd2b33",
+      "inspected": true,
+      "outcome": "pass"
+    }
+  ],
+  "proof_boundaries": {
+    "hosted": "absent",
+    "production": "absent",
+    "provider": "absent",
+    "payment": "absent",
+    "demand": "research evidence only"
+  }
+}

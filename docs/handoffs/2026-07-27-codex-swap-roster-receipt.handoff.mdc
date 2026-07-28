@@ -1,0 +1,37 @@
+---
+app: swap-roster-receipt
+lane: 12
+claim: 20260727T180113-0700-lane12-swap-roster-receipt
+status: active
+updated: 2026-07-27
+---
+
+# Swap Roster Receipt continuation
+
+## Current truth
+
+The independent repository is on branch `main`. The bounded CSV parser,
+header-based role detection, exact approved-event replay, roster comparison,
+formula-safe exception export, automatic local UI, responsive light/dark
+styles, pure tests, and Playwright proof exist.
+
+The clean-install and release matrix passes: format, lint, strict types, 14
+Vitest tests, 9 Playwright tests, dependency audit, secret scan, MIT check,
+project policy, production build, and 47-file package dry-run. Six final
+responsive light/dark screenshots were regenerated and individually inspected
+after fixing a skip-link capture artifact and dark surface contrast.
+`proof/browser-proof.json` records the hashes and proof boundaries;
+`proof/validation-receipt.json` records the release gates.
+
+## First incomplete step
+
+Make a coherent clean `main` commit. Publish only through the scoped GitHub
+helper, read back public `main`, record the state receipt, write the immutable
+completed-app registry record, and close Lane 12.
+
+## Boundaries
+
+Do not add hosted infrastructure, GitHub Pages, accounts, credentials,
+analytics, workforce-provider connections, payments, outreach, employee
+monitoring, employee scoring, inferred attendance, staffing/pay decisions,
+employment actions, or legal conclusions.

@@ -1,0 +1,4 @@
+employee_id,employee_name,shift_date,shift_start,shift_end,role,location
+E-002,Bea,2026-08-01,09:00,17:00,Front desk,North
+E-003,Cam,2026-08-02,10:00,18:00,Front desk,North
+E-004,Drew,2026-08-03,08:00,16:00,Warehouse,South
