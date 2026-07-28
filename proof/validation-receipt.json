@@ -99,7 +99,7 @@
   ],
   "proof_boundaries": {
     "local": "passed",
-    "github_publication": "not_run",
+    "github_publication": "passed_public_main",
     "hosted": "not_run",
     "production": "not_run",
     "provider": "not_run",
@@ -112,8 +112,14 @@
     "details": "All dependency, source, browser, formatting, type, screenshot, and terminal-color warnings or defects were fixed at their cause."
   },
   "publication_receipt": {
-    "status": "pending_scoped_github_helper",
-    "reserved_repository": "https://github.com/ownasquare/swap-roster-receipt",
-    "note": "The exact evidence-follow-up SHA will be stored by the scoped publisher, lane state, and immutable completed-app record because a committed file cannot contain its own commit SHA."
+    "status": "passed",
+    "repository_url": "https://github.com/ownasquare/swap-roster-receipt",
+    "visibility": "public",
+    "default_branch": "main",
+    "first_verified_sha": "7ed95dc5085801aaa91d73617e161143d89557be",
+    "first_local_remote_equal": true,
+    "first_api_readback": true,
+    "pages_enabled": false,
+    "note": "The exact final evidence-follow-up SHA is stored by the second scoped publisher receipt, lane state, and immutable completed-app record because a committed file cannot contain its own commit SHA."
   }
 }

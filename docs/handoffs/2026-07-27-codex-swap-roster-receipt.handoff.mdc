@@ -26,12 +26,18 @@ Validated source commit
 `439cc19808e5969cffda119ce00262b407beb9f5` exists. The evidence follow-up
 prevents ordinary E2E from rewriting screenshot bytes and has passed the full
 validation suite.
+The scoped publisher created public
+`https://github.com/ownasquare/swap-roster-receipt` and verified local and
+remote `main` at `7ed95dc5085801aaa91d73617e161143d89557be`. Independent
+public API readback confirms public visibility, default branch `main`, Pages
+disabled, and the same commit.
 
 ## First incomplete step
 
-Commit the evidence follow-up and prove a clean `main`. Publish only through
-the scoped GitHub helper, read back public `main`, record the state receipt,
-write the immutable completed-app registry record, and close Lane 12.
+Commit this first publication receipt, prove a clean `main`, and publish the
+evidence-only follow-up through the same scoped helper. Record its exact final
+SHA in lane state and the immutable completed-app registry record, then close
+Lane 12.
 
 ## Boundaries
 

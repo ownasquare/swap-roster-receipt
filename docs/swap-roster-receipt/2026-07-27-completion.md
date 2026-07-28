@@ -74,21 +74,31 @@ onboarding, login, credential, settings, or theme action exists.
 - The exact final evidence-follow-up SHA is recorded by the scoped publisher,
   lane state, and immutable completed-app record because this file cannot
   contain the SHA of the commit that contains its own final-SHA update.
+- First clean publication commit:
+  `7ed95dc5085801aaa91d73617e161143d89557be`.
 
 ## Push evidence
 
-- Reserved repository:
+- Repository:
   `https://github.com/ownasquare/swap-roster-receipt`
-- Visibility: pending scoped publication.
-- Default branch: pending scoped publication.
-- Local SHA: pending.
-- Remote SHA: pending.
-- API readback: pending.
+- Visibility: public.
+- Default branch: `main`.
+- First verified local SHA:
+  `7ed95dc5085801aaa91d73617e161143d89557be`.
+- First verified remote SHA:
+  `7ed95dc5085801aaa91d73617e161143d89557be`.
+- Publisher readback: repository creation, public visibility, default branch,
+  local/remote equality, and Pages-disabled metadata passed.
+- Independent public API readback: repository metadata and `commits/main`
+  returned the same SHA.
+- The exact final evidence-only follow-up SHA is recorded by the second scoped
+  publisher receipt, lane state, and immutable completed-app record.
 
 ## Proof labels
 
 - Local proof: passed.
-- GitHub publication proof: not run.
+- GitHub publication proof: passed for public `main`; final evidence follow-up
+  readback pending.
 - Hosted proof: not run.
 - Production proof: not run.
 - Provider proof: not run.
